@@ -1,3 +1,20 @@
+poetry (2.1.2+dfsg-1+deb13u1) trixie; urgency=medium
+
+  * Non-maintainer upload.
+  * CVE-2026-34591: Wheel Path Traversal Leading to Arbitrary File Write
+    (Closes: #1132609)
+
+ -- Adrian Bunk <bunk@debian.org>  Fri, 03 Jul 2026 18:25:04 +0300
+
+poetry (2.1.2+dfsg-1) unstable; urgency=medium
+
+  * New upstream version.
+  * d/control: Update pin version of poetry-core.
+  * d/control: Bump Standards-Version to 4.7.2 (from 4.7.0; no further
+    changes needed).
+
+ -- Emmanuel Arias <eamanu@debian.org>  Thu, 03 Apr 2025 20:49:58 -0300
+
 poetry (2.1.1+dfsg-3) unstable; urgency=medium
 
   * d/patches/increase-sleep-time-in-threading-test.patch: Add patch to
