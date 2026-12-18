@@ -2,3 +2,5 @@
 fix-env-manager.patch
 fix-tests.patch
 increase-sleep-time-in-threading-test.patch
+0001-installer-fix-path-traversal-10792.patch
+0002-perf-use-os.path.abspath-instead-of-Path.resolve-108.patch
